@@ -1,0 +1,13 @@
+[package]
+name = "sports_betting"
+version = "0.0.1"
+edition = "2024.beta"
+
+[dependencies]
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "framework/devnet" }
+
+[addresses]
+sports_betting = "0x0"
+
+[environments]
+devnet = "10355f06"
